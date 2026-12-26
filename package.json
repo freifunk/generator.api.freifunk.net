@@ -24,7 +24,7 @@
     "react-slugify": "5.0.0",
     "typescript": "5.9.3",
     "url": "0.11.4",
-    "webpack": "5.113.0"
+    "webpack": "5.114.4"
   },
   "devDependencies": {
     "@testing-library/cypress": "^10.0.3",
